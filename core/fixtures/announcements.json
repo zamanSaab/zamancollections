@@ -1,0 +1,15 @@
+[
+  {
+    "model": "core.announcement",
+    "pk": 1,
+    "fields": {
+      "title": "Summer Sale — Up to 50% off!",
+      "message": "Enjoy our special summer sale across selected collections. Limited time only.",
+      "start_date": "2025-06-01T00:00:00Z",
+      "end_date": "2025-07-15T23:59:59Z",
+      "link": "#",
+      "is_active": true,
+      "priority": 10
+    }
+  }
+]

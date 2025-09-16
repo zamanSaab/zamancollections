@@ -1,0 +1,11 @@
+[
+  {"model": "core.category", "pk": 1, "fields": {"name": "Clothing", "slug": "clothing", "description": "All clothing items.", "parent": null}},
+  {"model": "core.category", "pk": 2, "fields": {"name": "Electronics", "slug": "electronics", "description": "All electronics.", "parent": null}},
+  {"model": "core.category", "pk": 3, "fields": {"name": "Home & Living", "slug": "home-living", "description": "Home and living products.", "parent": null}},
+  {"model": "core.category", "pk": 4, "fields": {"name": "Men", "slug": "men", "description": "Men's clothing.", "parent": 1}},
+  {"model": "core.category", "pk": 5, "fields": {"name": "Women", "slug": "women", "description": "Women's clothing.", "parent": 1}},
+  {"model": "core.category", "pk": 6, "fields": {"name": "Mobiles", "slug": "mobiles", "description": "Mobile phones.", "parent": 2}},
+  {"model": "core.category", "pk": 7, "fields": {"name": "Laptops", "slug": "laptops", "description": "Laptops and notebooks.", "parent": 2}},
+  {"model": "core.category", "pk": 8, "fields": {"name": "Furniture", "slug": "furniture", "description": "Home furniture.", "parent": 3}},
+  {"model": "core.category", "pk": 9, "fields": {"name": "Decor", "slug": "decor", "description": "Home decor.", "parent": 3}}
+]

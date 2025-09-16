@@ -1,0 +1,477 @@
+/* Category page sub-category scroll and arrows */
+.subcategory-scroll {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    padding-bottom: 0.5rem;
+}
+.subcat-large {
+    width: 110px !important;
+    height: 110px !important;
+}
+.subcat-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    border: 1.5px solid #007bff;
+    color: #007bff;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 1.3rem;
+    z-index: 2;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    opacity: 0.92;
+    transition: background 0.15s, color 0.15s;
+}
+.subcat-arrow-left { left: 0.5rem; }
+.subcat-arrow-right { right: 0.5rem; }
+.subcat-arrow:active, .subcat-arrow:focus { background: #007bff; color: #fff; }
+@media (min-width: 768px) {
+    .subcat-arrow { display: none !important; }
+}
+.cat-desc {
+    min-height: 36px;
+}
+/* Home Featured Product Card Styles */
+.product-feature-card {
+    background: rgba(255,255,255,0.92);
+    border-radius: 1.2rem;
+    box-shadow: 0 4px 24px 0 rgba(31,38,135,0.10);
+    border: 1.5px solid #f3f3f3;
+    transition: transform 0.18s cubic-bezier(.2,.8,.2,1), box-shadow 0.18s;
+    min-height: 320px;
+}
+.product-feature-card:hover {
+    transform: translateY(-7px) scale(1.03);
+    box-shadow: 0 12px 32px 0 rgba(31,38,135,0.16);
+    border-color: #007bff33;
+}
+.product-thumb {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+.product-thumb-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2.5px solid #007bff33;
+    transition: border-color 0.18s;
+}
+.product-feature-card:hover .product-thumb-img {
+    border-color: #007bff;
+}
+.product-thumb-placeholder {
+    font-size: 2rem;
+    color: #007bff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.product-title {
+    font-size: 1.08rem;
+    color: #222;
+    font-weight: 600;
+}
+.product-desc {
+    min-height: 36px;
+}
+.product-price {
+    color: #007bff;
+    font-size: 1.08rem;
+}
+/* Unique Home Category Glass Cards */
+.category-scroll {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    padding-bottom: 0.5rem;
+}
+.category-glass-card {
+    min-width: 160px;
+    max-width: 180px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 32px 0 rgba(31,38,135,0.12);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid rgba(255,255,255,0.24);
+    transition: transform 0.22s cubic-bezier(.2,.8,.2,1), box-shadow 0.22s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.2rem 1rem 1rem 1rem;
+    position: relative;
+    cursor: pointer;
+}
+.category-glass-card:hover {
+    transform: translateY(-8px) scale(1.045);
+    box-shadow: 0 16px 40px 0 rgba(31,38,135,0.18);
+    background: rgba(255,255,255,0.32);
+}
+.cat-img-wrap {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+.cat-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2.5px solid #007bff33;
+    transition: border-color 0.18s;
+}
+.category-glass-card:hover .cat-img {
+    border-color: #007bff;
+}
+.cat-img-placeholder {
+    font-size: 2.1rem;
+    color: #007bff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.cat-title {
+    font-size: 1.1rem;
+    color: #222;
+    margin-top: 0.2rem;
+    margin-bottom: 0.1rem;
+    text-shadow: 0 1px 0 #fff;
+}
+/* Custom styles for Zaman Collection */
+
+/* General styles */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* Product card styles */
+.product-card {
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Product detail page */
+.product-image {
+    max-height: 400px;
+    object-fit: contain;
+}
+
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.thumbnail.active {
+    border-color: #007bff;
+}
+
+/* Cart styles */
+.cart-item img {
+    max-width: 100px;
+    object-fit: contain;
+}
+
+/* Category and brand cards */
+.category-card img,
+.brand-card img {
+    height: 150px;
+    object-fit: cover;
+}
+
+/* Footer styles */
+footer {
+    background-color: #343a40;
+    color: white;
+    margin-top: auto;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #007bff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .product-card img {
+        height: 150px;
+    }
+    
+    .category-card img,
+    .brand-card img {
+        height: 100px;
+    }
+}
+
+/* ----------------------------- */
+/* Animations & Hover Effects    */
+/* ----------------------------- */
+
+/* Fade-in for main content */
+.fade-in {
+    animation: fadeInUp 0.6s ease both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Card hover lift and shadow */
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+/* Image zoom on hover for product images */
+.card .card-img-top {
+    transition: transform 0.4s ease;
+}
+.card:hover .card-img-top {
+    transform: scale(1.06);
+}
+
+/* Button hover */
+.btn-primary {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0,123,255,0.2);
+}
+
+/* Navbar link underline animation */
+.navbar-nav .nav-link {
+    position: relative;
+    transition: color 0.15s ease;
+}
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: width 0.2s ease, left 0.2s ease;
+}
+.navbar-nav .nav-link:hover::after {
+    width: 60%;
+    left: 20%;
+}
+
+/* Badge pulse for cart count */
+.badge-pulse {
+    position: relative;
+}
+.badge-pulse::after {
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    background: rgba(0,123,255,0.12);
+    animation: pulse 1.8s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.9); opacity: 0.9; }
+    70% { transform: scale(1.25); opacity: 0; }
+    100% { transform: scale(1.25); opacity: 0; }
+}
+
+/* Small utility: subtle fade on images */
+.img-fade {
+    opacity: 0;
+    animation: imgFade 0.8s 0.2s forwards ease;
+}
+@keyframes imgFade {
+    to { opacity: 1; }
+}
+
+/* Modal zoom styles */
+.zoomable {
+    cursor: zoom-in;
+}
+
+.image-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+.image-modal.open {
+    opacity: 1;
+    visibility: visible;
+}
+.image-modal img {
+    max-width: 95%;
+    max-height: 90%;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+.image-modal .close-btn {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    color: white;
+    font-size: 28px;
+    background: transparent;
+    border: none;
+}
+
+/* Make thumbnails interactive */
+.thumbnail {
+    transition: transform 0.25s ease, box-shadow 0.2s ease;
+}
+.thumbnail:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* Announcements styles */
+.announcement-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+.announcement-card {
+    background: linear-gradient(90deg, rgba(255,255,255,0.98), rgba(245,247,250,0.98));
+    border-left: 4px solid #007bff;
+    border-radius: 8px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+.announcement-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(0,0,0,0.08);
+}
+.announcement-content h5 {
+    margin: 0;
+}
+.announcement-content p {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .announcement-wrapper {
+        flex-direction: row;
+        gap: 12px;
+    }
+    .announcement-card {
+        flex: 1 1 auto;
+    }
+}
+
+/* Product slider styles */
+.product-slider {
+    --thumb-size: 72px;
+}
+.slider-main {
+    position: relative;
+    height: 420px;
+    background: linear-gradient(180deg, #fff, #f8f9fa);
+    border-radius: 12px;
+}
+.slider-main .slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+.slider-main .slide img {
+    max-height: 380px;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 8px 26px rgba(0,0,0,0.08);
+}
+.slider-thumbs {
+    display: flex;
+    align-items: center;
+}
+.slider-thumbs .thumb {
+    width: var(--thumb-size);
+    height: var(--thumb-size);
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.slider-thumbs .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.slider-thumbs .thumb.active {
+    border-color: #007bff;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+}
+.slider-prev, .slider-next {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    opacity: 0.95;
+    transition: transform 0.12s ease, opacity 0.12s ease;
+}
+.slider-prev:hover, .slider-next:hover {
+    transform: scale(1.06);
+    opacity: 1;
+}
+
+@media (max-width: 767px) {
+    .slider-main { height: 320px; }
+    .product-slider { --thumb-size: 56px; }
+}

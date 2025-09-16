@@ -1,0 +1,114 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Zaman Collection{% endblock %}</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="{% static 'css/custom.css' %}" rel="stylesheet">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="{% url 'core:home' %}">{{ business_config.name }}</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'core:home' %}">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'core:product_list' %}">Products</a>
+                    </li>
+                    {% for cat in all_categories %}
+                        {% if cat.subcategories.all %}
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="{% url 'core:category_products' cat.slug %}" id="navbarCat{{ cat.pk }}" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    {{ cat.name }}
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarCat{{ cat.pk }}">
+                                    {% for sub in cat.subcategories.all %}
+                                        <li><a class="dropdown-item" href="{% url 'core:category_products' sub.slug %}">{{ sub.name }}</a></li>
+                                    {% endfor %}
+                                </ul>
+                            </li>
+                        {% else %}
+                            <li class="nav-item">
+                                <a class="nav-link" href="{% url 'core:category_products' cat.slug %}">{{ cat.name }}</a>
+                            </li>
+                        {% endif %}
+                    {% endfor %}
+                </ul>
+
+                <!-- Navbar search (submits to product_list) -->
+                <form class="d-none d-md-flex ms-3" method="get" action="{% url 'core:product_list' %}">
+                    <div class="input-group">
+                        <input name="q" class="form-control form-control-sm" type="search" placeholder="Search products..." aria-label="Search">
+                        <button class="btn btn-sm btn-primary" type="submit">Go</button>
+                    </div>
+                </form>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'core:cart' %}">
+                            Cart <span class="badge bg-primary badge-pulse">{{ cart_count }}</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 fade-in">
+        {% if messages %}
+            {% for message in messages %}
+                <div class="alert alert-{{ message.tags }}">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endif %}
+
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>{{ business_config.name }}</h5>
+                    <p>{{ business_config.description }}</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+                    <p>{{ business_config.address }}<br>
+                    Email: {{ business_config.email }}<br>
+                    Phone: {{ business_config.phone }}</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        {% if business_config.facebook_url %}
+                            <a href="{{ business_config.facebook_url }}" class="text-light me-2">Facebook</a>
+                        {% endif %}
+                        {% if business_config.instagram_url %}
+                            <a href="{{ business_config.instagram_url }}" class="text-light me-2">Instagram</a>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS: zoom modal -->
+    <script src="{% static 'js/zoom.js' %}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

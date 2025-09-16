@@ -1,0 +1,155 @@
+[
+    {
+        "model": "core.businessconfig",
+        "pk": 1,
+        "fields": {
+            "name": "Zaman Collection",
+            "description": "Your premier destination for high-quality unstitched clothing from the world's finest brands.",
+            "email": "info@zamancollection.com",
+            "phone": "+92 300 1234567",
+            "address": "123 Fashion Street, Lahore, Pakistan",
+            "facebook_url": "https://facebook.com/zamancollection",
+            "instagram_url": "https://instagram.com/zamancollection"
+        }
+    },
+    {
+        "model": "core.category",
+        "pk": 1,
+        "fields": {
+            "name": "Lawn Suits",
+            "slug": "lawn-suits",
+            "description": "Premium quality lawn suits perfect for summer wear"
+        }
+    },
+    {
+        "model": "core.category",
+        "pk": 2,
+        "fields": {
+            "name": "Cotton Collection",
+            "slug": "cotton-collection",
+            "description": "Comfortable cotton suits for everyday wear"
+        }
+    },
+    {
+        "model": "core.category",
+        "pk": 3,
+        "fields": {
+            "name": "Winter Collection",
+            "slug": "winter-collection",
+            "description": "Warm and stylish winter wear collection"
+        }
+    },
+    {
+        "model": "core.brand",
+        "pk": 1,
+        "fields": {
+            "name": "Gul Ahmed",
+            "slug": "gul-ahmed",
+            "description": "Leading textile brand known for quality and style"
+        }
+    },
+    {
+        "model": "core.brand",
+        "pk": 2,
+        "fields": {
+            "name": "Sana Safinaz",
+            "slug": "sana-safinaz",
+            "description": "Luxury designer brand for the modern woman"
+        }
+    },
+    {
+        "model": "core.brand",
+        "pk": 3,
+        "fields": {
+            "name": "Khaadi",
+            "slug": "khaadi",
+            "description": "Contemporary fashion with traditional aesthetics"
+        }
+    },
+    {
+        "model": "core.product",
+        "pk": 1,
+        "fields": {
+            "category": 1,
+            "brand": 1,
+            "name": "Summer Breeze Lawn Suit",
+            "slug": "summer-breeze-lawn-suit",
+            "description": "Beautiful 3-piece lawn suit with digital prints. Includes shirt, dupatta, and trouser.",
+            "price": "49.99",
+            "stock": 15,
+            "available": true,
+            "created": "2025-09-15T10:00:00Z",
+            "updated": "2025-09-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "core.productvariant",
+        "pk": 1,
+        "fields": {
+            "product": 1,
+            "name": "Size",
+            "value": "Small",
+            "price_adjustment": "0.00",
+            "stock": 5
+        }
+    },
+    {
+        "model": "core.productvariant",
+        "pk": 2,
+        "fields": {
+            "product": 1,
+            "name": "Size",
+            "value": "Medium",
+            "price_adjustment": "0.00",
+            "stock": 5
+        }
+    },
+    {
+        "model": "core.product",
+        "pk": 2,
+        "fields": {
+            "category": 2,
+            "brand": 2,
+            "name": "Classic Cotton Suit",
+            "slug": "classic-cotton-suit",
+            "description": "Elegant 3-piece cotton suit with embroidery. Perfect for daily wear.",
+            "price": "39.99",
+            "stock": 20,
+            "available": true,
+            "created": "2025-09-15T10:00:00Z",
+            "updated": "2025-09-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "core.product",
+        "pk": 3,
+        "fields": {
+            "category": 3,
+            "brand": 3,
+            "name": "Winter Velvet Collection",
+            "slug": "winter-velvet-collection",
+            "description": "Luxurious velvet suit with beautiful embroidery, perfect for winter occasions.",
+            "price": "89.99",
+            "stock": 10,
+            "available": true,
+            "created": "2025-09-15T10:00:00Z",
+            "updated": "2025-09-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "core.product",
+        "pk": 4,
+        "fields": {
+            "category": 1,
+            "brand": 2,
+            "name": "Premium Lawn Design",
+            "slug": "premium-lawn-design",
+            "description": "Designer lawn suit with intricate embroidery and digital prints.",
+            "price": "69.99",
+            "stock": 8,
+            "available": true,
+            "created": "2025-09-15T10:00:00Z",
+            "updated": "2025-09-15T10:00:00Z"
+        }
+    }
+]

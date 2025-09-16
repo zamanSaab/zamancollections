@@ -1,0 +1,42 @@
+[
+    {
+        "model": "core.productimage",
+        "pk": 1,
+        "fields": {
+            "product": 1,
+            "image": "products/summer-breeze-1.jpg",
+            "alt_text": "Summer Breeze Lawn Suit Front View",
+            "is_feature": true
+        }
+    },
+    {
+        "model": "core.productimage",
+        "pk": 2,
+        "fields": {
+            "product": 2,
+            "image": "products/classic-cotton-1.jpg",
+            "alt_text": "Classic Cotton Suit Front View",
+            "is_feature": true
+        }
+    },
+    {
+        "model": "core.productimage",
+        "pk": 3,
+        "fields": {
+            "product": 3,
+            "image": "products/winter-velvet-1.jpg",
+            "alt_text": "Winter Velvet Collection Front View",
+            "is_feature": true
+        }
+    },
+    {
+        "model": "core.productimage",
+        "pk": 4,
+        "fields": {
+            "product": 4,
+            "image": "products/premium-lawn-1.jpg",
+            "alt_text": "Premium Lawn Design Front View",
+            "is_feature": true
+        }
+    }
+]
